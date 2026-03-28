@@ -17,20 +17,20 @@
  * ============================================================
  */
 
-import sdk from 'node-appwrite';
+import * as sdk from 'node-appwrite';
 
 // ═══════════════════════════════════════════════
 // ◆  CONFIGURATION — À REMPLIR
 // ═══════════════════════════════════════════════
-const APPWRITE_ENDPOINT   = 'https://fra.cloud.appwrite.io/v1';
-const APPWRITE_PROJECT_ID = 'DndCalendarManage';
-const APPWRITE_API_KEY    = 'COLLE_TA_CLE_API_ICI';  // ← REMPLACE CETTE LIGNE
+const APPWRITE_ENDPOINT = 'https://fra.cloud.appwrite.io/v1';
+const APPWRITE_PROJECT_ID = '69c7bc8e003e59013708';
+const APPWRITE_API_KEY = 'standard_a3eb6b1116f054edb1cab0b59c58810430127bd28b5aa0590328e514a5e21f81e19430dd13876052021dc663d7859571bfb1a3fad17cc3d560a80bf28f67910aed21e07281cfa3942e29637a3134dc5e49a8280b2568202880328ff2a8ca42dfb990d0dd32c3ae0e482630d6a072208d94791d95ef593ff7ca0649d3d33b05e5';  // ← REMPLACE CETTE LIGNE
 // ═══════════════════════════════════════════════
 
 const DB_ID = 'dnd_db';
 const COL_CAMPAIGNS = 'campaigns';
-const COL_PROFILES  = 'profiles';
-const COL_AVAILS    = 'availabilities';
+const COL_PROFILES = 'profiles';
+const COL_AVAILS = 'availabilities';
 const BUCKET_AVATARS = 'avatars';
 const BUCKET_CAMPAIGN_IMAGES = 'campaign_images';
 
@@ -47,11 +47,11 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 async function run() {
     console.log('🎲 DnD Calendar Manager — Setup Appwrite\n');
 
-    if (APPWRITE_API_KEY === 'COLLE_TA_CLE_API_ICI') {
-        console.error('❌ Tu dois d\'abord coller ta clé API Appwrite dans ce fichier !');
-        console.error('   → Console Appwrite → Settings → API Keys → Create API Key');
-        process.exit(1);
-    }
+    // if (APPWRITE_API_KEY === 'standard_a3eb6b1116f054edb1cab0b59c58810430127bd28b5aa0590328e514a5e21f81e19430dd13876052021dc663d7859571bfb1a3fad17cc3d560a80bf28f67910aed21e07281cfa3942e29637a3134dc5e49a8280b2568202880328ff2a8ca42dfb990d0dd32c3ae0e482630d6a072208d94791d95ef593ff7ca0649d3d33b05e5') {
+    //     console.error('❌ Tu dois d\'abord coller ta clé API Appwrite dans ce fichier !');
+    //     console.error('   → Console Appwrite → Settings → API Keys → Create API Key');
+    //     process.exit(1);
+    // }
 
     // ── 1. Database ──────────────────────────────
     console.log('📦 Création de la base de données...');

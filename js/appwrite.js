@@ -1,10 +1,10 @@
 // ===== Appwrite Configuration =====
 
-const APPWRITE_PROJECT_ID = 'DndCalendarManage';
+const APPWRITE_PROJECT_ID = '69c7bc8e003e59013708';
 const APPWRITE_ENDPOINT = 'https://fra.cloud.appwrite.io/v1';
 
 // We will fill these later after creating the database/collections via the setup script
-let APPWRITE_DB_ID = 'dnd_db'; 
+let APPWRITE_DB_ID = 'dnd_db';
 let APPWRITE_COLLECTION_CAMPAIGNS = 'campaigns';
 let APPWRITE_COLLECTION_PROFILES = 'profiles';
 let APPWRITE_COLLECTION_AVAILABILITIES = 'availabilities';
@@ -12,8 +12,8 @@ let APPWRITE_BUCKET_AVATARS = 'avatars';
 let APPWRITE_BUCKET_CAMPAIGN_IMAGES = 'campaign_images';
 
 const client = new Appwrite.Client()
-    .setEndpoint(APPWRITE_ENDPOINT)
-    .setProject(APPWRITE_PROJECT_ID);
+  .setEndpoint(APPWRITE_ENDPOINT)
+  .setProject(APPWRITE_PROJECT_ID);
 
 const account = new Appwrite.Account(client);
 const databases = new Appwrite.Databases(client);
@@ -22,9 +22,9 @@ const Query = Appwrite.Query;
 const ID = Appwrite.ID;
 
 // EmailJS Configuration (To be filled by the user)
-const EMAILJS_PUBLIC_KEY = 'YOUR_EMAILJS_PUBLIC_KEY';
-const EMAILJS_SERVICE_ID = 'YOUR_EMAILJS_SERVICE_ID';
-const EMAILJS_TEMPLATE_ID = 'YOUR_EMAILJS_TEMPLATE_ID';
+const EMAILJS_PUBLIC_KEY = 'n5aZWc68w2XXKnRhH';
+const EMAILJS_SERVICE_ID = 'service_vazh8fg';
+const EMAILJS_TEMPLATE_ID = 'template_prsb19h';
 
 try {
   if (typeof emailjs !== 'undefined') {
@@ -35,6 +35,6 @@ try {
 }
 
 // Global session state
-var activeCampaign = null; 
+var activeCampaign = null;
 var MONTH_NAMES = ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre'];
 var DAYS = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
