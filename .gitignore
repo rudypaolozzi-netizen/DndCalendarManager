@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+setup/node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Env / secrets
+.env
+setup/.env
+
+# Logs
+*.log

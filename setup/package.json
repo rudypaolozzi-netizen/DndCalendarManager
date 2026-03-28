@@ -1,0 +1,12 @@
+{
+  "name": "dnd-calendar-manager-setup",
+  "version": "1.0.0",
+  "description": "Script de setup automatique pour créer les collections Appwrite",
+  "type": "module",
+  "scripts": {
+    "setup": "node init-appwrite.mjs"
+  },
+  "dependencies": {
+    "node-appwrite": "^14.0.0"
+  }
+}
